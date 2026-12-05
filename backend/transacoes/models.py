@@ -20,6 +20,7 @@ class Transacao(models.Model):
     data = models.DateField()
     tipo = models.CharField(max_length=10, choices=TIPO_CHOICES)
     status = models.CharField(max_length=10, choices=STATUS_CHOICES, default='PENDENTE')
+    observacao = models.TextField(blank=True, null=True)
     usuario = models.ForeignKey(Usuario, on_delete=models.CASCADE)
     categoria = models.ForeignKey(Categoria, on_delete=models.CASCADE)
 

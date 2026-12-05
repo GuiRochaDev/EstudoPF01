@@ -10,6 +10,7 @@ def listar_transacoes(request):
         'data',
         'tipo',
         'status',
+        'observacao',
         'usuario_id',
         'categoria_id',
     )
@@ -24,6 +25,7 @@ def listar_transacoes_pendentes(request):
         'data',
         'tipo',
         'status',
+        'observacao',
         'usuario_id',
         'categoria_id',
     )
